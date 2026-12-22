@@ -1,5 +1,11 @@
 # DisinfoSharedTask-Checker
 
+Please note that this is the first time this checker is being used for the Shared Task, and it has not yet been
+comprehensively tested. If you encounter any issues or have suggestions, please contact the checker author at
+[contact@amodzelewski.com](mailto:contact@amodzelewski.com) or
+[arkadius.modzelewski@gmail.com](mailto:arkadius.modzelewski@gmail.com), with
+[kolos.ann@gmail.com](mailto:kolos.ann@gmail.com) in CC.
+
 Check your submission ZIP for the Shared Task on Disinformation Detection **before** you send it.
 The required format is described in [SUBMISSION_README.md](SUBMISSION_README.md).
 
