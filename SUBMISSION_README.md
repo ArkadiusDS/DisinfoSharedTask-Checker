@@ -75,13 +75,27 @@ This document describes the submission procedure for the [Shared Task on Disinfo
    └── SK_1.tsv
    ```
 
-7. **Submission portal.** Participants must send the ZIP file via email to [kolos.ann@gmail.com](mailto:kolos.ann@gmail.com), adding [contact@amodzelewski.com](mailto:contact@amodzelewski.com) and [bsnlp@cs.helsinki.fi](mailto:bsnlp@cs.helsinki.fi) in CC.
+7. **Check your submission.** Before sending your ZIP file, we recommend validating its format with the submission checker, available at [https://github.com/ArkadiusDS/DisinfoSharedTask-Checker](https://github.com/ArkadiusDS/DisinfoSharedTask-Checker):
 
-8. **Deadline.** Submissions must be made by 7 January 2027 AoE. Late submissions will not be evaluated.
+   ```bash
+   python check_submission.py <team_name>_submission.zip
+   ```
 
-9. **Evaluation.** The official evaluation metric is the **F1-score for the disinformation class**, computed separately for each language. Results will be sent to participants who successfully submitted a few days after the deadline and published on the shared task web page after the test phase ends.
+   or, with [uv](https://docs.astral.sh/uv/):
 
-10. **System description papers.** Participants may submit a system description paper (not obligatory but highly recommended) following the instructions on the [Slavic NLP 2027 workshop page](https://bsnlp.cs.helsinki.fi/call-for-papers.html) (further instructions will be sent shortly). At least one co-author of a system description paper will be asked to review a system paper of another team.
+   ```bash
+   uv run check_submission.py <team_name>_submission.zip
+   ```
+
+   The checker verifies the format only; it does not score your predictions.
+
+8. **Submission portal.** Participants must send the ZIP file via email to [kolos.ann@gmail.com](mailto:kolos.ann@gmail.com), adding [contact@amodzelewski.com](mailto:contact@amodzelewski.com) and [bsnlp@cs.helsinki.fi](mailto:bsnlp@cs.helsinki.fi) in CC.
+
+9. **Deadline.** Submissions must be made by 7 January 2027 AoE. Late submissions will not be evaluated.
+
+10. **Evaluation.** The official evaluation metric is the **F1-score for the disinformation class**, computed separately for each language. Results will be sent to participants who successfully submitted a few days after the deadline and published on the shared task web page after the test phase ends.
+
+11. **System description papers.** Participants should submit a system description paper (not obligatory but highly recommended) following the instructions on the [Slavic NLP 2027 workshop page](https://bsnlp.cs.helsinki.fi/call-for-papers.html) (further instructions will be sent shortly). At least one co-author of a system description paper will be asked to review a system paper of another team. Upon acceptance shared task system paper will be included in Proceedings of SlavicNLP Workshop
 
 For any further questions, please email both [bsnlp@cs.helsinki.fi](mailto:bsnlp@cs.helsinki.fi) and [contact@amodzelewski.com](mailto:contact@amodzelewski.com).
 
